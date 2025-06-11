@@ -1,0 +1,50 @@
+{
+    "database": {
+        "schema": {
+            "story_pages": {
+                "id": {
+                    "type": "uuid",
+                    "description": "Unique identifier for the story page"
+                },
+                "page_number": {
+                    "type": "integer",
+                    "description": "Sequential page number in the story"
+                },
+                "content": {
+                    "type": "text",
+                    "description": "The story content for this page"
+                },
+                "comment_id": {
+                    "type": "text",
+                    "description": "ID of the comment that triggered this page generation"
+                }
+            },
+            "processed_comments": {
+                "id": {
+                    "type": "text",
+                    "description": "Comment ID used as primary key"
+                },
+                "comment_id": {
+                    "type": "text",
+                    "description": "ID of the comment that has been processed"
+                }
+            },
+            "comments": {
+                "id": {
+                    "type": "text",
+                    "description": "Comment ID"
+                },
+                "content": {
+                    "type": "text",
+                    "description": "Comment text content"
+                },
+                "username": {
+                    "type": "text",
+                    "description": "Username of comment author"
+                }
+            }
+        },
+        "instructions": "This system creates an infinite story by monitoring recent comments. When a user comments within the last 5 minutes and that comment hasn't been processed, it triggers AI story generation. The system maintains story continuity by using the last 5 pages as context for new story generation."
+    }
+}
+
