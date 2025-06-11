@@ -28,20 +28,6 @@
                     "type": "text",
                     "description": "ID of the comment that has been processed"
                 }
-            },
-            "comments": {
-                "id": {
-                    "type": "text",
-                    "description": "Comment ID"
-                },
-                "content": {
-                    "type": "text",
-                    "description": "Comment text content"
-                },
-                "username": {
-                    "type": "text",
-                    "description": "Username of comment author"
-                }
             }
         },
         "instructions": "This system creates an infinite story by monitoring recent comments. When a user comments within the last 5 minutes and that comment hasn't been processed, it triggers AI story generation. The system maintains story continuity by using the last 5 pages as context for new story generation."
